@@ -13,5 +13,10 @@
     "id": 3,
     "name": "Patrick",
     "role": "DevOps Engineer"
+  },
+  {
+    "id":4,
+    "name": "new edit",
+    "role": "version control assignment task 2"
   }
 ]
