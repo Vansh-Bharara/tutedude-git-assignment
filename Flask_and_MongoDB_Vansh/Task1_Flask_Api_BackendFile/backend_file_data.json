@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "Backend Developer"
+  },
+  {
+    "id": 2,
+    "name": "Will Smith",
+    "role": "Frontend Developer"
+  },
+  {
+    "id": 3,
+    "name": "Patrick",
+    "role": "DevOps Engineer"
+  }
+]
