@@ -30,6 +30,10 @@ def index():
     except (PyMongoError, ValueError) as exc :
         return render_template('form.html', error=f"Failed to upload data : {exc}"),500
 
+@app.route('/todo')
+def todopage():
+    return render_template('todo.html')
+
 @app.route('/success', methods=["GET"])
 def success():
     return render_template('success.html')
